@@ -8,6 +8,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.0.3] - 2026-12-07
+
 ### Added
 
 - A canonical `Makefile` for local formatting, linting, testing, auditing,
@@ -65,5 +67,6 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - CI workflows aligned with supply-chain playbook v1.1; Renovate granted
   `create-github-app-token` permissions
 
-[Unreleased]: https://github.com/graelo/git-perms/compare/v0.0.2...HEAD
+[Unreleased]: https://github.com/graelo/git-perms/compare/v0.0.3...HEAD
+[0.0.3]: https://github.com/graelo/git-perms/compare/v0.0.2...v0.0.3
 [0.0.2]: https://github.com/graelo/git-perms/compare/v0.0.1...v0.0.2
